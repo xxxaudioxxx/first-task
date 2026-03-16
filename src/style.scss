@@ -1,0 +1,85 @@
+$bg: #0f172a;
+$card: #1e293b;
+$text: #f8fafc;
+$muted: #94a3b8;
+$accent: #38bdf8;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #020617, $bg);
+  color: $text;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 60px 20px;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  padding: 8px 14px;
+  margin-bottom: 18px;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-radius: 999px;
+  color: $accent;
+  font-size: 14px;
+}
+
+.title {
+  margin: 0 0 16px;
+  font-size: 42px;
+}
+
+.subtitle {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  color: $muted;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+
+  .card {
+    padding: 24px;
+    background: rgba(30, 41, 59, 0.9);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    h2 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-size: 22px;
+    }
+
+    p {
+      margin: 0;
+      color: $muted;
+      line-height: 1.6;
+    }
+  }
+}
+
+@media (max-width: 800px) {
+  .title {
+    font-size: 32px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
